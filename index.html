@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080a14">
+  <meta name="description" content="마왕의 저주로 꺼져 가는 별을 되살리는 뱀 기사, 네이븐의 이야기. 별의 서약.">
+  <title>별의 서약</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sky-deco" aria-hidden="true"></div>
+
+  <div class="app">
+    <header class="hud" aria-label="기사 상태">
+      <div class="hud-id">
+        <div class="sigil" aria-hidden="true">✦</div>
+        <div class="hud-who">
+          <strong id="hud-name">―</strong>
+          <span id="hud-level">Lv.1</span>
+        </div>
+      </div>
+
+      <div class="hud-bars">
+        <div class="statbar hp">
+          <span class="statbar-label">HP</span>
+          <div class="track"><div class="fill" id="hp-fill"></div></div>
+          <span class="statbar-num" id="hp-text">0/0</span>
+        </div>
+        <div class="statbar mp">
+          <span class="statbar-label">MP</span>
+          <div class="track"><div class="fill" id="mp-fill"></div></div>
+          <span class="statbar-num" id="mp-text">0/0</span>
+        </div>
+      </div>
+
+      <div class="hud-meta">
+        <span class="coin" title="코인">◉ <b id="coin-text">0</b></span>
+        <span class="xp" id="xp-text">EXP 0</span>
+      </div>
+    </header>
+
+    <main id="stage" class="stage"></main>
+  </div>
+
+  <footer class="foot">
+    <span>별의 서약</span>
+    <span class="foot-dot">·</span>
+    <span>숫자키 1~4로 전투 메뉴 선택</span>
+  </footer>
+
+  <div id="modal-root" class="modal-root" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <h2 id="modal-title"></h2>
+        <button class="modal-x" type="button" data-modal-close aria-label="닫기">×</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
